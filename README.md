@@ -1,69 +1,110 @@
-# Ola Data Analytics End-to-End Project
+# 🚖 Ola Data Analytics - End-to-End Project
 
-![OLA Logo](https://github.com/Sujald06/Ola-Data-Analytics-End-to-End-Project/blob/main/image.png)
+![Ola Banner](image.png)
 
-## Project Overview
+> **End-to-End Data Analytics Project** analyzing 1,03,024 Ola ride bookings in Bengaluru to uncover insights on booking patterns, cancellations, demand trends, and customer behavior.
 
-This project analyzes Ola ride data for Bengaluru, focusing on booking trends, ride cancellations, demand patterns, and customer behavior. The goal is to extract meaningful insights and provide data-driven recommendations for service improvement.
+---
 
-## Dataset Description
+## 🌟 Project Overview
 
-The dataset consists of **103,024 ride bookings** with key attributes including:
+This project performs a complete **Exploratory Data Analysis (EDA)** on Ola ride data using **SQL, Excel, and Power BI**. The main objective is to identify key business problems like high cancellation rates and provide actionable recommendations to improve service efficiency and customer satisfaction.
 
-- **Booking Status**: Success, Canceled (by Customer/Driver), or Incomplete.
-- **Vehicle Type**: Auto, Bike, Prime Sedan, Mini, etc.
-- **Pickup & Drop Locations**: Major areas in Bengaluru.
-- **Ride Metrics**: Vehicle Time to Arrive (VTAT), Customer Time to Arrive (CTAT), Ride Distance.
-- **Fare & Payment Methods**: Fare amount, Payment mode (Cash, UPI, Credit/Debit Card).
-- **Cancellation Reasons**: Detailed reasons for customer/driver cancellations.
+---
 
-## Key Insights
+## 📊 Dataset Description
 
-### 1. Booking Status Breakdown
+- **Total Records**: 103,024 ride bookings
+- **Time Period**: Bengaluru (Simulated Data)
+- **Key Columns**:
+  - Booking Status (Success / Canceled by Customer / Canceled by Driver)
+  - Vehicle Type (Auto, Bike, Prime Sedan, Mini, etc.)
+  - Pickup & Drop Locations
+  - Ride Distance, VTAT, CTAT
+  - Fare Amount & Payment Method
+  - Cancellation Reasons
+  - Driver & Customer Ratings
+
+---
+
+## 🔍 Key Insights
+
+### Booking Status
+
 - **Successful Rides**: **62.09%**
 - **Canceled by Driver**: **17.89%**
 - **Canceled by Customer**: **10.19%**
 
-### 2. Ride Distance Analysis
-- **Average Ride Distance**: **14.19 km**
-- **Maximum Ride Distance**: **49 km**
-- **Minimum Ride Distance**: **0 km** (likely due to incomplete bookings)
+### Ride & Fare Analysis
 
-### 3. Fare Insights
+- **Average Ride Distance**: **14.19 km**
 - **Average Fare**: **₹548.75**
 - **Maximum Fare**: **₹2,999**
-- **Minimum Fare**: **₹100**
 
-### 4. Customer & Driver Ratings
-- **Average Driver Rating**: **4.0**
-- **Average Customer Rating**: **4.0**
+### Payment Preferences
 
-### 5. Payment Method Distribution
-- **Cash**: **54.75%**
-- **UPI**: **40.46%**
-- **Credit Card**: **3.81%**
-- **Debit Card**: **0.98%**
+- **Cash**: 54.75%
+- **UPI**: 40.46%
+- **Credit/Debit Card**: ~4.8%
 
-## Tools & Technologies Used
-- **SQL**: Data extraction, transformation, and analysis.
-- **Power BI**: Interactive dashboards and visualizations.
-- **Excel**: Initial data cleaning and preprocessing.
+### Ratings
 
-## How to Use This Project
+- **Average Driver Rating**: 4.0
+- **Average Customer Rating**: 4.0
 
-### Clone the Repository
+---
+
+## 🛠️ Tools & Technologies
+
+| Tool         | Purpose                               |
+| ------------ | ------------------------------------- |
+| **SQL**      | Data querying & analysis              |
+| **Power BI** | Interactive Dashboard & Visualization |
+| **Excel**    | Data exploration & preprocessing      |
+| **Python**   | (Optional - for advanced analysis)    |
+
+---
+
+## 📁 Project Structure
+
 ```bash
-git clone https://github.com/Sujald06/Ola-Data-Analytics-End-to-End-Project.git
+Ola-Data-Analytics-End-to-End-Project/
+├── Bookings2.xlsx              # Raw Dataset
+├── Ola Dashboard.pbix          # Power BI Dashboard
+├── ola_data_analytics.sql      # All SQL Queries
+├── image.png                   # Project Banner
+├── README.md
+└── (Other supporting files)
 ```
 
-### Data Exploration
-- Open <a href="https://github.com/Sujald06/Ola-Data-Analytics-End-to-End-Project/blob/main/Bookings2.xlsx"> Raw Dataset</a> in Excel to explore raw ride data.
-- Use <a href ="https://github.com/Sujald06/Ola-Data-Analytics-End-to-End-Project/blob/main/ola_data_analytics.sql"> SQL Solved Questions</a> for running SQL queries on the dataset.
-- Load <a href ="https://github.com/Sujald06/Ola-Data-Analytics-End-to-End-Project/blob/main/Ola%20Dashboard.pbix"> Dashboard</a> in Power BI Desktop to analyze interactive dashboards.
+````
+
+---
+
+## 🚀 How to Use This Project
+
+1. **Clone the Repository**
+
+   ```bash
+   git clone https://github.com/ojasss11/Ola-Data-Analytics-End-to-End-Project.git
+   cd Ola-Data-Analytics-End-to-End-Project
+   ```
+
+2. **Explore the Data**
+   - Open `Bookings2.xlsx` in Excel
+   - Run SQL queries from `ola_data_analytics.sql`
+   - Open `Ola Dashboard.pbix` in **Power BI Desktop** for interactive dashboards
+
+---
+
+## 👨‍💻 About the Author
+
+**Ojas Bidkar**
+Full-Stack Next.js Developer & 3D Web Developer
+Aspiring Data Analyst & Data Scientist
+
+- **GitHub**: [ojasss11](https://github.com/ojasss11)
+- **LinkedIn**: [Ojas Bidkar](https://www.linkedin.com/in/ojas-bidkar-17ba8927b/)
 
 
-
-*Note: This project is based on simulated data for analytical purposes.*
-
-
-
+````
